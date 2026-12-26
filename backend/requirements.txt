@@ -1,0 +1,6 @@
+anthropic>=2.25
+fastapi
+uvicorn
+ortools
+pytest
+httpx

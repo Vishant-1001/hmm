@@ -1,0 +1,38 @@
+{
+ "buildings": 40,
+ "seconds": 218,
+ "results": {
+  "Our planner, with replanning": {
+   "nights": 0.6,
+   "finish": 45.3,
+   "moves": 12.5,
+   "left": 7.3,
+   "over": 0.3,
+   "all_legal": 37
+  },
+  "Our planner, one plan only": {
+   "nights": 8.9,
+   "finish": 42.2,
+   "moves": 11.2,
+   "left": 6.7,
+   "over": 2.1,
+   "all_legal": 16
+  },
+  "Two-week waves": {
+   "nights": 28.9,
+   "finish": 48.4,
+   "moves": 11.2,
+   "left": 8.3,
+   "over": 2.1,
+   "all_legal": 11
+  },
+  "Clear everyone out": {
+   "nights": 1221.7,
+   "finish": 46.3,
+   "moves": 68.8,
+   "left": 8.3,
+   "over": 0.8,
+   "all_legal": 21
+  }
+ }
+}
